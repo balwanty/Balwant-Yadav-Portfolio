@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balwant Yadav — Engineer · Athlete · Creator</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Personal portfolio of Balwant Yadav. MBA Candidate at IIM Udaipur (2026-28), former Software/IT Professional, and Hybrid Athlete & Fitness Content Creator.">
+  <meta name="keywords" content="Balwant Yadav, IIM Udaipur, NIT Jalandhar, Software Engineer, IT Services, Hybrid Athlete, Fitness Content Creator, Product Marketing, B2B Marketing">
+  <meta name="author" content="Balwant Yadav">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <style>
+    /* CSS DESIGN SYSTEM */
+    :root {
+      /* Colors */
+      --bg-navy: #0B1D3A;
+      --bg-navy-mid: #122543;
+      --bg-card: rgba(255, 255, 255, 0.03);
+      --bg-card-hover: rgba(255, 255, 255, 0.07);
+      
+      --accent-silver: #E2E8F0;
+      --accent-silver-trans: rgba(226, 232, 240, 0.15);
+      --accent-blue: #2E6FD8;
+      --accent-blue-glow: rgba(46, 111, 216, 0.15);
+      --accent-gold: #D4AF37;
+      --accent-gold-glow: rgba(212, 175, 55, 0.15);
+      
+      --text-off-white: #F5F7FA;
+      --text-muted: #8A9BB5;
+      
+      /* Typography */
+      --font-display: 'Playfair Display', serif;
+      --font-body: 'Inter', sans-serif;
+      --font-mono: 'Space Mono', monospace;
+      
+      /* Transitions */
+      --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      --transition-fast: all 0.2s ease-out;
+    }
+
+    /* Reset & Base Styles */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-navy);
+      color: var(--text-off-white);
+      font-family: var(--font-body);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Premium Grid Overlay Background */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+      background-size: 100px 100px;
+      pointer-events: none;
+      z-index: 100;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-navy);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 4px;
+      border: 2px solid var(--bg-navy);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--accent-blue);
+    }
+
+    /* Layout Containers */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 6rem 2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 4rem 1.25rem;
+      }
+    }
+
+    /* Typography Utilities */
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      color: var(--text-off-white);
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.5rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition-fast);
+    }
+
+    /* Universal Section Header styling */
+    .section-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--accent-blue);
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      font-family: var(--font-display);
+      line-height: 1.2;
+      color: var(--text-off-white);
+      max-width: 800px;
+    }
+
+    .section-divider {
+      width: 60px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-blue) 0%, var(--accent-silver) 50%, transparent 100%);
+      margin: 1.25rem 0 3rem 0;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .mx-auto {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Fade-up animations */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, opacity;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.85rem 2rem;
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      border-radius: 4px;
+      transition: var(--transition-smooth);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-silver);
+      color: var(--bg-navy);
+      border: 1px solid var(--accent-silver);
+    }
+
+    .btn-primary:hover {
+      background-color: transparent;
+      color: var(--accent-silver);
+      box-shadow: 0 0 20px var(--accent-silver-trans);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost {
+      background-color: transparent;
+      color: var(--accent-silver);
+      border: 1px solid var(--accent-silver-trans);
+    }
+
+    .btn-ghost:hover {
+      background-color: var(--accent-silver-trans);
+      border-color: var(--accent-silver);
+      transform: translateY(-2px);
+    }
+
+    /* 1. NAVBAR */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 70px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background-color: rgba(11, 29, 58, 0.8);
+      border-bottom: 1px solid var(--accent-silver-trans);
+      z-index: 1000;
+      transition: var(--transition-smooth);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: var(--font-mono);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      letter-spacing: 0.05em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.25rem;
+    }
+
+    .nav-link {
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      position: relative;
+      padding: 0.25rem 0;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background-color: var(--accent-blue);
+      transition: var(--transition-fast);
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--text-off-white);
+    }
+
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    /* Mobile Hamburger Menu */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      z-index: 1100;
+    }
+
+    .menu-toggle .bar {
+      display: block;
+      width: 24px;
+      height: 2px;
+      margin: 5px auto;
+      background-color: var(--text-off-white);
+      transition: var(--transition-fast);
+    }
+
+    /* Mobile Navigation Drawer */
+    .mobile-nav {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 75%;
+      max-width: 320px;
+      height: 100vh;
+      background-color: rgba(11, 29, 58, 0.98);
+      backdrop-filter: blur(20px);
+      border-left: 1px solid var(--accent-silver-trans);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 2.5rem;
+      z-index: 1050;
+      transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .mobile-nav.active {
+      right: 0;
+    }
+
+    .mobile-link {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--text-muted);
+    }
+
+    .mobile-link:hover, .mobile-link.active {
+      color: var(--text-off-white);
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      
+      /* Hamburger animation when active */
+      .menu-toggle.active .bar:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+      }
+      .menu-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+      }
+      .menu-toggle.active .bar:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+    }
+
+    /* 2. HERO SECTION */
+    .hero-section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      background-color: var(--bg-navy);
+      padding: 8rem 2rem 4rem 2rem;
+      overflow: hidden;
+    }
+
+    /* Subtle radial gradient glow */
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, var(--accent-blue-glow) 0%, transparent 65%);
+      top: 15%;
+      right: -10%;
+      pointer-events: none;
+      z-index: 1;
+      filter: blur(80px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 4rem;
+      align-items: center;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-image-container {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 2;
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      aspect-ratio: 1;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--accent-silver-trans);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      transition: var(--transition-smooth);
+    }
+
+    .hero-image-wrapper::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, transparent 60%, rgba(11, 29, 58, 0.4) 100%);
+      pointer-events: none;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transition: var(--transition-smooth);
+    }
+
+    .hero-image-wrapper:hover {
+      transform: translateY(-8px) scale(1.02);
+      border-color: rgba(226, 232, 240, 0.4);
+      box-shadow: 0 30px 60px rgba(46, 111, 216, 0.25);
+    }
+
+    .hero-image-wrapper:hover .hero-image {
+      transform: scale(1.05);
+    }
+
+    .hero-image-glow {
+      position: absolute;
+      width: 120%;
+      height: 120%;
+      background: radial-gradient(circle, var(--accent-blue-glow) 0%, transparent 70%);
+      z-index: -1;
+      filter: blur(40px);
+      pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: var(--accent-blue);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-title {
+      font-size: clamp(3.5rem, 8vw, 6rem);
+      line-height: 0.95;
+      font-family: var(--font-display);
+      margin-bottom: 2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-first {
+      color: var(--text-off-white);
+    }
+
+    .hero-last {
+      color: var(--accent-silver);
+      opacity: 0.9;
+    }
+
+    .hero-tagline {
+      font-size: clamp(1.1rem, 2vw, 1.4rem);
+      color: var(--text-muted);
+      max-width: 750px;
+      margin-bottom: 2.5rem;
+      font-weight: 300;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .pill {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.45rem 1rem;
+      border: 1px solid rgba(226, 232, 240, 0.2);
+      border-radius: 20px;
+      color: var(--text-muted);
+      transition: var(--transition-smooth);
+    }
+
+    .pill:hover {
+      border-color: var(--accent-silver);
+      color: var(--text-off-white);
+      background-color: rgba(255, 255, 255, 0.02);
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    /* Scroll Down Indicator */
+    .scroll-indicator {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+      z-index: 2;
+    }
+
+    .scroll-text {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--text-muted);
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 60px;
+      background: linear-gradient(to bottom, var(--accent-blue) 0%, transparent 100%);
+      animation: scroll-pulse 2s infinite ease-in-out;
+      transform-origin: top;
+    }
+
+    @keyframes scroll-pulse {
+      0% { transform: scaleY(0.1); opacity: 0.3; }
+      50% { transform: scaleY(1); opacity: 1; }
+      100% { transform: scaleY(0.1); opacity: 0.3; }
+    }
+
+    @media (max-width: 900px) {
+      .hero-section {
+        padding-top: 8rem;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+      }
+      .hero-image-container {
+        order: -1;
+      }
+      .hero-image-wrapper {
+        max-width: 280px;
+      }
+      .scroll-indicator {
+        display: none;
+      }
+    }
+
+    /* 3. ABOUT SECTION */
+    .about-section {
+      background-color: var(--bg-navy-mid);
+      position: relative;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4.5rem;
+      align-items: start;
+    }
+
+    .about-text-col p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 1.75rem;
+    }
+
+    .about-text-col p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .stat-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--accent-silver-trans);
+      padding: 2rem;
+      border-radius: 4px;
+      transition: var(--transition-smooth);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent-silver-trans), transparent);
+      transform: translateX(-100%);
+      transition: var(--transition-smooth);
+    }
+
+    .stat-card:hover {
+      transform: translateY(-4px);
+      background-color: var(--bg-card-hover);
+      border-color: rgba(226, 232, 240, 0.3);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .stat-card:hover::before {
+      transform: translateX(100%);
+    }
+
+    .stat-number {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 2.25rem;
+      font-weight: 600;
+      color: var(--accent-silver);
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      display: block;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 900px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* 4. EDUCATION SECTION */
+    .education-section {
+      background-color: var(--bg-navy);
+    }
+
+    .education-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    .education-card {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      background-color: var(--bg-card);
+      border-left: 4px solid var(--accent-gold);
+      padding: 2.5rem;
+      border-radius: 0 4px 4px 0;
+      transition: var(--transition-smooth);
+    }
+
+    .education-card:hover {
+      background-color: var(--bg-card-hover);
+      transform: translateX(6px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .edu-year {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      color: var(--accent-gold);
+      font-weight: 700;
+    }
+
+    .edu-degree {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      line-height: 1.3;
+    }
+
+    .edu-school {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      color: var(--accent-blue);
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+
+    .edu-desc {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 900px) {
+      .education-card {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 2rem;
+      }
+    }
+
+    /* 5. PROFESSIONAL CAREER SECTION */
+    .career-section {
+      background-color: var(--bg-navy-mid);
+    }
+
+    .career-container {
+      margin-top: 1rem;
+    }
+
+    .career-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--accent-silver-trans);
+      padding: 3rem;
+      border-radius: 4px;
+      transition: var(--transition-smooth);
+      position: relative;
+    }
+
+    .career-card:hover {
+      border-color: rgba(226, 232, 240, 0.3);
+      background-color: var(--bg-card-hover);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .career-header {
+      margin-bottom: 2rem;
+    }
+
+    .career-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      border: 1px solid rgba(226, 232, 240, 0.15);
+      padding: 0.35rem 0.85rem;
+      border-radius: 20px;
+      margin-bottom: 1.25rem;
+    }
+
+    .career-role {
+      font-size: 1.75rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .career-company {
+      font-family: var(--font-body);
+      font-size: 1.1rem;
+      color: var(--accent-blue);
+      font-weight: 600;
+    }
+
+    .career-bullets {
+      list-style-type: none;
+    }
+
+    .career-bullets li {
+      position: relative;
+      padding-left: 1.75rem;
+      margin-bottom: 1.25rem;
+      color: var(--text-muted);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .career-bullets li:last-child {
+      margin-bottom: 0;
+    }
+
+    .career-bullets li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--accent-silver);
+      font-weight: bold;
+    }
+
+    .career-bullets li strong {
+      color: var(--text-off-white);
+      font-weight: 500;
+    }
+
+    @media (max-width: 600px) {
+      .career-card {
+        padding: 2rem 1.5rem;
+      }
+    }
+
+    /* 6. FITNESS JOURNEY SECTION */
+    .fitness-section {
+      background-color: var(--bg-navy);
+    }
+
+    .fitness-intro {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      max-width: 850px;
+      margin-bottom: 3.5rem;
+    }
+
+    .fitness-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-bottom: 4rem;
+    }
+
+    .fitness-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--accent-silver-trans);
+      padding: 2.5rem;
+      border-radius: 4px;
+      transition: var(--transition-smooth);
+    }
+
+    .fitness-card:hover {
+      transform: translateY(-5px);
+      background-color: var(--bg-card-hover);
+      border-color: rgba(226, 232, 240, 0.3);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    }
+
+    .fitness-icon {
+      font-size: 2.25rem;
+      margin-bottom: 1.5rem;
+      display: inline-block;
+    }
+
+    .fitness-card-title {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .fitness-card-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+
+    /* Milestones Row */
+    .fitness-milestones {
+      display: flex;
+      justify-content: flex-start;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      border-top: 1px solid var(--accent-silver-trans);
+      padding-top: 2.5rem;
+    }
+
+    .milestone-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      background-color: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(226, 232, 240, 0.1);
+      padding: 0.75rem 1.5rem;
+      border-radius: 30px;
+      transition: var(--transition-smooth);
+    }
+
+    .milestone-badge:hover {
+      border-color: var(--accent-blue);
+      background-color: rgba(46, 111, 216, 0.05);
+    }
+
+    .milestone-icon {
+      font-size: 1.25rem;
+    }
+
+    .milestone-text {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-off-white);
+    }
+
+    @media (max-width: 900px) {
+      .fitness-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+    }
+
+    /* 7. CONTENT CREATION + BRAND COLLABORATIONS */
+    .creator-section {
+      background-color: var(--bg-navy-mid);
+    }
+
+    .creator-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .creator-text-col p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 1.75rem;
+    }
+
+    .creator-text-col p:last-child {
+      margin-bottom: 0;
+    }
+
+    .creator-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 2.5rem;
+    }
+
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.4rem 1rem;
+      border: 1px solid rgba(226, 232, 240, 0.15);
+      background-color: rgba(255, 255, 255, 0.01);
+      border-radius: 4px;
+      color: var(--text-muted);
+      transition: var(--transition-fast);
+    }
+
+    .tag:hover {
+      border-color: var(--accent-blue);
+      color: var(--text-off-white);
+      background-color: rgba(46, 111, 216, 0.05);
+    }
+
+    /* Brands Col */
+    .brand-grid-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--accent-blue);
+      margin-bottom: 1.5rem;
+    }
+
+    .brand-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .brand-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--accent-silver-trans);
+      padding: 1.5rem;
+      border-radius: 4px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 110px;
+      transition: var(--transition-smooth);
+    }
+
+    .brand-card:hover {
+      transform: translateY(-3px);
+      background-color: var(--bg-card-hover);
+      border-color: rgba(226, 232, 240, 0.3);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .brand-name {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text-off-white);
+    }
+
+    .brand-cat {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-gold);
+    }
+
+    @media (max-width: 900px) {
+      .creator-grid {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .brand-grid {
+        grid-template-columns: 1fr;
+      }
+      .brand-card {
+        height: auto;
+        gap: 0.75rem;
+        padding: 1.25rem;
+      }
+    }
+
+    /* 8. ACHIEVEMENTS SECTION */
+    .achievements-section {
+      background-color: var(--bg-navy);
+    }
+
+    .achievements-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .achievement-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.75rem;
+      background-color: var(--bg-card);
+      border: 1px solid var(--accent-silver-trans);
+      padding: 2rem;
+      border-radius: 4px;
+      transition: var(--transition-smooth);
+    }
+
+    .achievement-item:hover {
+      transform: translateX(4px);
+      background-color: var(--bg-card-hover);
+      border-color: rgba(226, 232, 240, 0.25);
+    }
+
+    .ach-medal {
+      font-size: 2rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .ach-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      line-height: 1.3;
+    }
+
+    .ach-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 600px) {
+      .achievement-item {
+        padding: 1.5rem;
+        gap: 1.25rem;
+      }
+      .ach-medal {
+        font-size: 1.75rem;
+      }
+      .ach-title {
+        font-size: 1.15rem;
+      }
+    }
+
+    /* 9. CONNECT SECTION */
+    .connect-section {
+      background-color: var(--bg-navy-mid);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Subtle radial gradient glow */
+    .connect-section::after {
+      content: '';
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, var(--accent-blue-glow) 0%, transparent 65%);
+      bottom: -15%;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 1;
+      filter: blur(60px);
+    }
+
+    .connect-subtext {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 4rem auto;
+      line-height: 1.6;
+    }
+
+    .connect-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .connect-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--accent-silver-trans);
+      padding: 2.5rem 2rem;
+      border-radius: 4px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+
+    .connect-card:hover {
+      transform: translateY(-5px);
+      background-color: var(--bg-card-hover);
+      border-color: var(--accent-blue);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    }
+
+    .connect-icon {
+      font-size: 2.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .connect-platform {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--text-off-white);
+    }
+
+    .connect-handle {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 1.75rem;
+    }
+
+    .connect-arrow {
+      font-size: 1.1rem;
+      color: var(--accent-blue);
+      transition: var(--transition-fast);
+    }
+
+    .connect-card:hover .connect-arrow {
+      transform: translateX(4px);
+      color: var(--text-off-white);
+    }
+
+    @media (max-width: 900px) {
+      .connect-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+      .connect-card {
+        padding: 2rem;
+      }
+      .connect-handle {
+        margin-bottom: 1rem;
+      }
+    }
+
+    /* 10. FOOTER */
+    .footer {
+      background-color: var(--bg-navy);
+      border-top: 1px solid var(--accent-silver-trans);
+      padding: 3rem 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-left p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+
+    .footer-right .footer-brand {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--accent-gold);
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 600px) {
+      .footer-container {
+        flex-direction: column;
+        gap: 1.25rem;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">BY</a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#career" class="nav-link">Career</a>
+        <a href="#fitness" class="nav-link">Fitness</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#connect" class="nav-link">Connect</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#education" class="mobile-link">Education</a>
+      <a href="#career" class="mobile-link">Career</a>
+      <a href="#fitness" class="mobile-link">Fitness</a>
+      <a href="#achievements" class="mobile-link">Achievements</a>
+      <a href="#connect" class="mobile-link">Connect</a>
+    </div>
+  </nav>
+
+  <!-- 2. HERO SECTION -->
+  <section id="hero" class="hero-section">
+    <div class="hero-grid fade-up">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Engineer · Athlete · Creator</p>
+        <h1 class="hero-title">
+          <span class="hero-first">Balwant</span><br>
+          <span class="hero-last">Yadav</span>
+        </h1>
+        <p class="hero-tagline">MBA Candidate at IIM Udaipur · Hybrid Athlete · Content Creator</p>
+        
+        <div class="hero-pills">
+          <span class="pill">IIM Udaipur ’28</span>
+          <span class="pill">NIT Jalandhar ’22</span>
+          <span class="pill">Hybrid Athlete</span>
+          <span class="pill">Content Creator</span>
+        </div>
+        
+        <div class="hero-ctas">
+          <a href="#connect" class="btn btn-primary">Connect With Me</a>
+          <a href="#career" class="btn btn-ghost">View My Journey</a>
+        </div>
+      </div>
+      
+      <div class="hero-image-container">
+        <div class="hero-image-glow"></div>
+        <div class="hero-image-wrapper">
+          <img src="assets/profile.jpg" alt="Balwant Yadav Portrait" class="hero-image">
+        </div>
+      </div>
+    </div>
+    
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll to explore</span>
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT SECTION -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <p class="section-eyebrow">01 / ABOUT ME</p>
+      <h2 class="section-title">Academic rigor, corporate experience, athletic discipline.</h2>
+      <div class="section-divider"></div>
+      
+      <div class="about-grid">
+        <div class="about-text-col fade-up">
+          <p>I started my journey with a strong analytical foundation, earning my B.Tech in Instrumentation & Control Engineering from the National Institute of Technology Jalandhar (Class of 2022). This engineering background instilled in me a deep passion for problem-solving, structured analytical thinking, and a systems-oriented mindset.</p>
+          <p>Following graduation, I spent over 3 years in the IT services industry as a software professional. Working in a fast-paced corporate environment, I honed my technical capabilities, managed backend systems, and built client-facing communication skills. This hands-on experience taught me how to translate complex technical workflows into real-world business value.</p>
+          <p>Driven to bridge the gap between engineering excellence and commercial strategy, I pivoted to pursue my MBA at the Indian Institute of Management Udaipur (Batch 2026–28). My career goal lies at the intersection of Marketing & General Management, specifically focusing on B2B Marketing and Product Marketing. Outside the boardroom, I live as a hybrid athlete and fitness content creator, dedicated to cultivating speed, strength, and endurance.</p>
+        </div>
+        
+        <div class="about-stats-col fade-up">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Years IT Experience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">6</span>
+              <span class="stat-label">Brand Collaborations</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">2</span>
+              <span class="stat-label">Half Marathons</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">2028</span>
+              <span class="stat-label">IIM Udaipur MBA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. EDUCATION SECTION -->
+  <section id="education" class="education-section">
+    <div class="container">
+      <p class="section-eyebrow">02 / EDUCATION</p>
+      <h2 class="section-title">Academic Journey</h2>
+      <div class="section-divider"></div>
+      
+      <div class="education-timeline fade-up">
+        <!-- Card 1 -->
+        <div class="education-card">
+          <div class="edu-meta">
+            <span class="edu-year">2026–2028</span>
+          </div>
+          <div class="edu-details">
+            <h3 class="edu-degree">MBA — Marketing & General Management</h3>
+            <h4 class="edu-school">Indian Institute of Management Udaipur (IIM Udaipur)</h4>
+            <p class="edu-desc">Focusing on marketing strategy, general management, consumer behavior, B2B Marketing, and Product Marketing. Gaining strategic insights to bridge technology and market placement.</p>
+          </div>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="education-card">
+          <div class="edu-meta">
+            <span class="edu-year">2018–2022</span>
+          </div>
+          <div class="edu-details">
+            <h3 class="edu-degree">B.Tech — Instrumentation & Control Engineering</h3>
+            <h4 class="edu-school">National Institute of Technology Jalandhar (NIT Jalandhar)</h4>
+            <p class="edu-desc">Analytical and engineering foundation. Active in sports. Represented NIT Jalandhar at national inter-NIT sports.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PROFESSIONAL CAREER SECTION -->
+  <section id="career" class="career-section">
+    <div class="container">
+      <p class="section-eyebrow">03 / CAREER</p>
+      <h2 class="section-title">Professional Experience</h2>
+      <div class="section-divider"></div>
+      
+      <div class="career-container fade-up">
+        <div class="career-card">
+          <div class="career-header">
+            <span class="career-badge">2022–2026 · IT Services</span>
+            <h3 class="career-role">Software / IT Professional</h3>
+            <h4 class="career-company">IT Services Industry</h4>
+          </div>
+          <ul class="career-bullets">
+            <li><strong>Technical Acumen:</strong> Developed robust systems and managed backend architectures over 3+ years in the IT services industry, ensuring scale and stability.</li>
+            <li><strong>Client-Facing Experience:</strong> Successfully collaborated with global clients, gathering requirements and delivering software solutions that aligned with user needs.</li>
+            <li><strong>Systems-Thinking Mindset:</strong> Applied engineering problem-solving methodologies to resolve complex software issues and optimize performance.</li>
+            <li><strong>Business Synergy:</strong> Integrated technology workflows with business goals, developing a sharp understanding of how digital products create market value and revenue.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FITNESS JOURNEY SECTION -->
+  <section id="fitness" class="fitness-section">
+    <div class="container">
+      <p class="section-eyebrow">04 / ATHLETIC DISCIPLINE</p>
+      <h2 class="section-title">The Hybrid Athlete Journey</h2>
+      <div class="section-divider"></div>
+      
+      <p class="fitness-intro fade-up">
+        Training as a hybrid athlete means refusing to compromise. I build speed, strength, and endurance simultaneously—challenging the notion that a strength athlete cannot run, and a runner cannot lift. This dedication translates directly into academic focus and professional grit.
+      </p>
+      
+      <div class="fitness-grid fade-up">
+        <!-- Card 1 -->
+        <div class="fitness-card">
+          <div class="fitness-icon">🏋️</div>
+          <h3 class="fitness-card-title">Strength Training</h3>
+          <p class="fitness-card-desc">Focusing on powerlifting compounds and functional strength. Building a resilient physical foundation to support heavy loads and prevent athletic injury.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="fitness-card">
+          <div class="fitness-icon">🏃</div>
+          <h3 class="fitness-card-title">Running & Endurance</h3>
+          <p class="fitness-card-desc">Logging road and trail miles to build aerobic power. Garmin Forerunner 165 acts as my primary training computer, providing live pacing, heart rate, and training dynamics data.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="fitness-card">
+          <div class="fitness-icon">📊</div>
+          <h3 class="fitness-card-title">Data-Driven Training</h3>
+          <p class="fitness-card-desc">Leveraging heart rate variability, training load, VO2 max estimation, and sleep patterns. Optimizing recovery and nutrition scientifically for peak physical preparedness.</p>
+        </div>
+      </div>
+      
+      <div class="fitness-milestones fade-up">
+        <div class="milestone-badge">
+          <span class="milestone-icon">🏅</span>
+          <span class="milestone-text">2× Half Marathon Finisher</span>
+        </div>
+        <div class="milestone-badge">
+          <span class="milestone-icon">⚡</span>
+          <span class="milestone-text">5 x 10K Completions</span>
+        </div>
+        <div class="milestone-badge">
+          <span class="milestone-icon">⌚</span>
+          <span class="milestone-text">Garmin Athlete (Strava Tracked)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTENT CREATION + BRAND COLLABORATIONS -->
+  <section id="creator" class="creator-section">
+    <div class="container">
+      <p class="section-eyebrow">05 / CONTENT & BRANDS</p>
+      <h2 class="section-title">Digital Footprint & Collaborations</h2>
+      <div class="section-divider"></div>
+      
+      <div class="creator-grid">
+        <div class="creator-text-col fade-up">
+          <p>I started documenting my training online to show that professional ambition, academic excellence, and peak physical fitness can coexist. In the fitness, lifestyle, and mindset niche on Instagram, my goal is to provide authentic, relatable storytelling that goes beyond polished highlights.</p>
+          <p>I share my daily routines, training breakdowns, and the actual mental hurdles of balancing an MBA at IIM Udaipur with a rigorous hybrid training schedule. This transparency has built a highly engaged community of people who value discipline, personal progress, and lifestyle optimization.</p>
+          <p>Through this authentic relationship, I have collaborated with leading fitness, lifestyle, and health brands. I work to align brand values with my community’s aspirations, promoting products that support a high-performance, active life.</p>
+          
+          <div class="creator-tags">
+            <span class="tag">Fitness & Training</span>
+            <span class="tag">Lifestyle</span>
+            <span class="tag">Mindset</span>
+            <span class="tag">MBA Journey</span>
+            <span class="tag">Hybrid Athlete</span>
+          </div>
+        </div>
+        
+        <div class="creator-brands-col fade-up">
+          <p class="brand-grid-eyebrow">Brand Collaborations</p>
+          <div class="brand-grid">
+            <div class="brand-card">
+              <span class="brand-name">WhatZnext</span>
+              <span class="brand-cat">Apparel</span>
+            </div>
+            <div class="brand-card">
+              <span class="brand-name">BetterAlt India</span>
+              <span class="brand-cat">Supplements</span>
+            </div>
+            <div class="brand-card">
+              <span class="brand-name">Leap India</span>
+              <span class="brand-cat">Supplements</span>
+            </div>
+            <div class="brand-card">
+              <span class="brand-name">Apto</span>
+              <span class="brand-cat">Recovery</span>
+            </div>
+            <div class="brand-card">
+              <span class="brand-name">Provilac</span>
+              <span class="brand-cat">High-Protein Milk</span>
+            </div>
+            <div class="brand-card">
+              <span class="brand-name">SockSoho</span>
+              <span class="brand-cat">Activewear / Socks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. ACHIEVEMENTS SECTION -->
+  <section id="achievements" class="achievements-section">
+    <div class="container">
+      <p class="section-eyebrow">06 / ACCOMPLISHMENTS</p>
+      <h2 class="section-title">Key Milestones</h2>
+      <div class="section-divider"></div>
+      
+      <div class="achievements-list fade-up">
+        <!-- Item 1 -->
+        <div class="achievement-item">
+          <div class="ach-medal">🥉</div>
+          <div class="ach-info">
+            <h3 class="ach-title">Bronze Medal — Volleyball, ITUSA Sports Fest</h3>
+            <p class="ach-desc">Represented NIT Jalandhar at the All India Inter-NIT Sports Festival hosted at NIT Kurukshetra, displaying team cohesion and tactical skill.</p>
+          </div>
+        </div>
+        
+        <!-- Item 2 -->
+        <div class="achievement-item">
+          <div class="ach-medal">🏆</div>
+          <div class="ach-info">
+            <h3 class="ach-title">All India Inter-NIT Volleyball Team Selection</h3>
+            <p class="ach-desc">Selected to represent NIT Jalandhar in the prestigious national volleyball sports festival, competing against top engineering institutes in the country.</p>
+          </div>
+        </div>
+        
+        <!-- Item 3 -->
+        <div class="achievement-item">
+          <div class="ach-medal">🥉</div>
+          <div class="ach-info">
+            <h3 class="ach-title">3rd Place — Intermega Inter-School Quiz Competition (2015)</h3>
+            <p class="ach-desc">Achieved a podium finish among 60+ schools across Punjab, demonstrating strong general knowledge and quick recall under pressure.</p>
+          </div>
+        </div>
+        
+        <!-- Item 4 -->
+        <div class="achievement-item">
+          <div class="ach-medal">🌐</div>
+          <div class="ach-info">
+            <h3 class="ach-title">Top 10 — All India Britannia Inter-School Quiz (2014–15)</h3>
+            <p class="ach-desc">Secured the 10th position at the national final round of a highly competitive quiz championship drawing entries from across India.</p>
+          </div>
+        </div>
+        
+        <!-- Item 5 -->
+        <div class="achievement-item">
+          <div class="ach-medal">📸</div>
+          <div class="ach-info">
+            <h3 class="ach-title">Member — Institute Media Cell, NIT Jalandhar</h3>
+            <p class="ach-desc">Contributed to campus communications, visual story-boarding, event coverage, and creative design, developing media and public relations skills early on.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CONNECT SECTION -->
+  <section id="connect" class="connect-section">
+    <div class="container fade-up">
+      <p class="section-eyebrow text-center">07 / GET IN TOUCH</p>
+      <h2 class="section-title text-center">Find me where I show up.</h2>
+      <div class="section-divider mx-auto"></div>
+      
+      <p class="connect-subtext text-center">
+        Whether you are a recruiter looking for a marketing leader with a technical edge, a wellness brand seeking authentic collaborations, or simply a fellow student/athlete on a growth journey—let’s start a conversation.
+      </p>
+      
+      <div class="connect-grid">
+        <!-- Card 1 -->
+        <a href="https://www.linkedin.com/in/balwantyadav" target="_blank" rel="noopener" class="connect-card">
+          <div class="connect-icon">💼</div>
+          <h3 class="connect-platform">LinkedIn</h3>
+          <p class="connect-handle">balwantyadav</p>
+          <span class="connect-arrow">→</span>
+        </a>
+        
+        <!-- Card 2 -->
+        <a href="https://www.instagram.com/_balwant.yadav_" target="_blank" rel="noopener" class="connect-card">
+          <div class="connect-icon">📸</div>
+          <h3 class="connect-platform">Instagram</h3>
+          <p class="connect-handle">@balwant.yadav</p>
+          <span class="connect-arrow">→</span>
+        </a>
+        
+        <!-- Card 3 -->
+        <a href="https://strava.app.link/iFwaG0xKd4b" target="_blank" rel="noopener" class="connect-card">
+          <div class="connect-icon">🏃</div>
+          <h3 class="connect-platform">Strava</h3>
+          <p class="connect-handle">Balwant Yadav</p>
+          <span class="connect-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <p>© 2026 Balwant Yadav. All rights reserved.</p>
+      </div>
+      <div class="footer-right">
+        <p class="footer-brand">BY · IIM UDAIPUR ’28</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT CONTROLLER -->
+  <script>
+    // 1. DOM Elements
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mobileNav = document.querySelector('.mobile-nav');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('section');
+
+    // 2. Mobile Drawer Navigation Toggle
+    function toggleMenu() {
+      menuToggle.classList.toggle('active');
+      mobileNav.classList.toggle('active');
+      
+      // Prevent body scrolling when menu is open
+      if (mobileNav.classList.contains('active')) {
+        document.body.style.overflow = 'hidden';
+      } else {
+        document.body.style.overflow = '';
+      }
+    }
+
+    menuToggle.addEventListener('click', toggleMenu);
+
+    // Close menu when a link is clicked
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (mobileNav.classList.contains('active')) {
+          toggleMenu();
+        }
+      });
+    });
+
+    // 3. Scroll-triggered Fade-up Animation (IntersectionObserver)
+    const fadeUpOptions = {
+      threshold: 0.1,
+      rootMargin: "0px 0px -50px 0px"
+    };
+
+    const fadeUpObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          // Once visible, stop observing to prevent repeatedly refiring
+          observer.unobserve(entry.target);
+        }
+      });
+    }, fadeUpOptions);
+
+    document.querySelectorAll('.fade-up').forEach(element => {
+      fadeUpObserver.observe(element);
+    });
+
+    // 4. Active Link Highlight on Scroll
+    const scrollOptions = {
+      threshold: 0.3,
+      rootMargin: "-10% 0px -60% 0px"
+    };
+
+    const activeSectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          
+          // Update desktop links
+          navLinks.forEach(link => {
+            if (link.getAttribute('href') === `#${id}`) {
+              link.classList.add('active');
+            } else {
+              link.classList.remove('active');
+            }
+          });
+
+          // Update mobile overlay links
+          mobileLinks.forEach(link => {
+            if (link.getAttribute('href') === `#${id}`) {
+              link.classList.add('active');
+            } else {
+              link.classList.remove('active');
+            }
+          });
+        }
+      });
+    }, scrollOptions);
+
+    sections.forEach(section => {
+      activeSectionObserver.observe(section);
+    });
+  </script>
+</body>
+</html>
